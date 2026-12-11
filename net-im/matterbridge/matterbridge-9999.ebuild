@@ -15,8 +15,7 @@ LICENSE="AGPL-3"
 SLOT="0"
 KEYWORDS=""
 
-# Upstream's go.mod currently specifies go 1.26.0.
-BDEPEND+=" >=dev-lang/go-1.26:="
+BDEPEND+=" >=dev-lang/go-1.26.0:="
 
 if [[ ${PV} != 9999 ]]; then
     EGIT_COMMIT="v${PV}"
