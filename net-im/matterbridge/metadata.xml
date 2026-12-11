@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <email>emil@chud.cyou</email>
+    <name>Emil Williams</name>
+  </maintainer>
+  <longdescription lang="en">
+    Multi-protocol Chat Bridge "Talk to Everything."
+    Supports IRC, Mumble, XMPP, Telegram, etc.
+  </longdescription>
+</pkgmetadata>

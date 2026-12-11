@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <email>emil@chud.cyou</email>
+    <name>Emil Williams</name>
+  </maintainer>
+  <longdescription lang="en">
+    Utility to create binary executables to be used with the SUID flag.
+    Useful for enabling commands or scripts with SUID.
+  </longdescription>
+</pkgmetadata>
