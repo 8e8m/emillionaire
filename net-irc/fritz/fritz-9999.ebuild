@@ -39,7 +39,7 @@ RDEPEND="
 		dev-libs/fcgi
 		dev-lang/perl
 		dev-perl/FCGI
-		app-text/figlet
+		app-misc/figlet
 	)
 "
 DEPEND="arsenal? ( dev-libs/fcgi )"
