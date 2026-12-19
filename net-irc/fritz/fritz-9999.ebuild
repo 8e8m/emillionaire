@@ -26,6 +26,11 @@ RDEPEND="
 	sys-apps/openrc
 "
 
+src_unpack() {
+	export GIT_DEFAULT_HASH=sha256
+	git-r3_src_unpack
+}
+
 src_install() {
 	emake DESTDIR="${D}" SYSCONFDIR="${EPREFIX}/etc" install
 	# pin the interpreter fritz was built for
