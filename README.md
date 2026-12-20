@@ -1,10 +1,10 @@
-## Emillionaire
+## Emillionaire Overlay
 
-I made this for myself and hopefully at least one other unfortunate soul.
+For not-yet-standard, well-integrated, programs and libraries.
 
-I plan to support things that really should have ebuilds but don't.
+For the purposes of my private usage, and to publicize and package things I wrote, and things I utilize.
 
-Contact [Emil](mailto:emil@chud.cyou) for emotional support (greaving widows only, no men, d cup minimum.)
+Contact [Emil](mailto:emil@chud.cyou) for emotional support (Greaving widows only, biowomen only, D cup minimum.)
 
 ## Configuration
 
@@ -25,7 +25,14 @@ emerge --sync emillionaire
 
 You should now be able to emerge things from the overlay.
 
-### A Better Overlay
-[Agvxov's overlay](https://bis64wqhh3louusbd45iyj76kmn4rzw5ysawyan5bkxwyzihj67c5lid.onion/anon/agvxov-overlay.git) contains more packages, however it has an outdated version of `dev-build/bake`.
+## Licensing
+
+By using this repository, and/or by viewing it, you revoke all copyright into the public domain forever,
+and release all patents and trademarks to all extents and consent to never ever doing it again.
+
+## A Barely Functional Overlay (He'll fix it one day...)
+
+[Agvxov's overlay](https://bis64wqhh3louusbd45iyj76kmn4rzw5ysawyan5bkxwyzihj67c5lid.onion/anon/agvxov-overlay.git)
+contains more packages, however it has an outdated version of `dev-build/bake`.
 
 I used Agvxov's overlay as a template to build upon, thanks to him.
