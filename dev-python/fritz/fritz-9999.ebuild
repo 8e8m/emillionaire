@@ -18,7 +18,7 @@ if [[ ${PV} == 9999 ]] ; then
 	EGIT_REPO_URI="https://github.com/agvxov/fritz.git"
 else
 	# no upstream tags; snapshot of master
-	EGIT_COMMIT="a4484b644c91b91e2eed36f2b444a00187c4a6e6"
+	EGIT_COMMIT="934daf0234bc442d66f4eb78e76b53e69e163b11"
 	SRC_URI="https://github.com/agvxov/fritz/archive/${EGIT_COMMIT}.tar.gz -> ${P}.tar.gz"
 	S="${WORKDIR}/${PN}-${EGIT_COMMIT}"
 	KEYWORDS="~amd64"
