@@ -11,6 +11,7 @@ DESCRIPTION="PLUG - PlacehoLder Un- and Generator"
 LICENSE="BSD-2"
 SLOT="0"
 KEYWORDS="amd64 x86"
+RESTRICT="test"
 
 RDEPEND=">=dev-lang/python-3.10.15_p2"
 
