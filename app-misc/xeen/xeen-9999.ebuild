@@ -3,10 +3,11 @@
 
 EAPI=8
 
-EGIT_REPO_URI="https://bis64wqhh3louusbd45iyj76kmn4rzw5ysawyan5bkxwyzihj67c5lid.onion/~anon/xeen.git"
-inherit git-r3-tor
+EGIT_REPO_URI="https://github.com/agvxov/xeen.git"
+inherit git-r3
 
 DESCRIPTION="Code screenshooter utility."
+HOMEPAGE="https://github.com/agvxov/xeen"
 
 IUSE="+stb freetype"
 REQUIRED_USE="^^ ( stb freetype )"
