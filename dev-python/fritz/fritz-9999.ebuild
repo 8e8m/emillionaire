@@ -69,7 +69,7 @@ src_install() {
 
 	if use arsenal ; then
 		exeinto "${ARMDIR}"
-		doexe arsenal/{AM,AM2,ascii,hate,parrot,tell}.pl
+		doexe arsenal/{AM,ascii,parrot,tell}.pl
 		newexe arsenal/hibot/hibot.out hibot
 		insinto "${ARMDIR}"
 		doins arsenal/Small.flf
