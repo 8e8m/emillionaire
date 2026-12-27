@@ -1,0 +1,57 @@
+#!/sbin/openrc-run
+
+name="Gorillanest"
+description="Gorillanest Git server"
+
+GN_HOME="/var/lib/gorillanest"
+GN_APP="/usr/libexec/gorillanest"
+GN_LOG="/var/log/gorillanest"
+GN_RUN="/run/${RC_SVCNAME}"
+
+directory="${GN_HOME}"
+command="${GN_APP}/gorillanest"
+command_user="git:git"
+command_background=true
+pidfile="${GN_RUN}/${RC_SVCNAME}.pid"
+
+_depend() {
+	need net
+}
+
+depend() {
+	_depend
+}
+
+link_app_file() {
+	local source="$1" target="${GN_HOME}/$1"
+
+	if [ ! -e "${target}" ] && [ ! -L "${target}" ]; then
+		ln -s "${GN_APP}/${source}" "${target}" || return 1
+	fi
+}
+
+start_pre() {
+	checkpath --directory --mode 0750 --owner git:git "${GN_HOME}" || return 1
+	checkpath --directory --mode 0750 --owner git:git "${GN_HOME}/.env" || return 1
+	checkpath --directory --mode 0750 --owner git:git "${GN_HOME}/repositories" || return 1
+	checkpath --directory --mode 0750 --owner git:git "${GN_LOG}" || return 1
+	checkpath --directory --mode 0750 --owner git:git "${GN_RUN}" || return 1
+
+	local item
+	for item in PATH perl-modules service utility www \
+		gn-cgi gn-check gn-daemon gn-fcgi gn-init gn-web \
+		user-permission-cache.pl; do
+		link_app_file "${item}" || return 1
+	done
+
+	if [ ! -e "${GN_HOME}/gorillanest.default.ini" ] &&
+	   [ ! -L "${GN_HOME}/gorillanest.default.ini" ]; then
+		ln -s /etc/gorillanest/gorillanest.default.ini \
+			"${GN_HOME}/gorillanest.default.ini" || return 1
+	fi
+	if [ ! -e "${GN_HOME}/gorillanest.ini" ] &&
+	   [ ! -L "${GN_HOME}/gorillanest.ini" ]; then
+		ln -s /etc/gorillanest/gorillanest.ini \
+			"${GN_HOME}/gorillanest.ini" || return 1
+	fi
+}
