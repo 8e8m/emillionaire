@@ -1,0 +1,13 @@
+--- a/gorillanest
++++ b/gorillanest
+@@ -5 +5 @@
+-for program in carton bwrap git lighttpd; do
++for program in bwrap git lighttpd; do
+@@ -29 +29 @@
+-. venv/bin/activate
++# Python dependencies are installed system-wide by Portage.
+@@ -31,3 +31 @@
+-export PERL5LIB=".:local/lib/perl5/:$PERL5LIB"
+-# Go
+-export PATH="gopath/bin/:$PATH"
++export PERL5LIB=".:$PERL5LIB"
